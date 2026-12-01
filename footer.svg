@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-label="Stay curious. Keep building.">
+<defs><linearGradient id="line"><stop stop-color="#9d9af5"/><stop offset="1" stop-color="#71d5c5"/></linearGradient></defs>
+<style>.wave{animation:drift 12s linear infinite}@keyframes drift{to{transform:translateX(-600px)}}@media(prefers-reduced-motion:reduce){.wave{animation:none}}</style>
+<g class="wave" fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".6"><path d="M0 28q150-34 300 0t300 0t300 0t300 0t300 0t300 0"/><path d="M0 36q150-25 300 0t300 0t300 0t300 0t300 0t300 0" opacity=".4"/></g>
+<text x="600" y="85" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3" fill="#8391b3">STAY CURIOUS. KEEP BUILDING.</text></svg>

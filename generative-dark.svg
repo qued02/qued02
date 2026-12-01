@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="174" viewBox="0 0 560 174" role="img" aria-label="Animation, with character.">
+<rect x="1" y="1" width="558" height="172" rx="16" fill="#141c30" stroke="#2b3653"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="28" y="40" fill="#a29af4" font-size="11" letter-spacing="1.8">01 / GENERATIVE AI</text>
+<text x="28" y="82" fill="#e1e8ff" font-size="23" font-weight="600">Animation, with character.</text>
+<text x="28" y="139" fill="#9aaacb" font-size="13">Wan2.2 · Dual LoRA · Motion consistency</text></g>
+<path d="M390 38l22 13v26l-22 13-22-13V51z M390 38v26l22 13 M368 51l22 13v26" fill="none" stroke="#a29af4" stroke-width="2" transform="translate(110 -12)"/>
+</svg>
